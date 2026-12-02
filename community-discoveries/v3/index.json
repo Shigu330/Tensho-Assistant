@@ -1,14 +1,14 @@
 {
  "Format": "tensho-discoveries",
  "Version": 3,
- "Written": "2026-11-23T00:00:00+00:00",
+ "Written": "2026-11-29T00:00:00+00:00",
  "Files": [
   {
    "Name": "kind-01.jsonl.gz",
    "Kind": 1,
    "Count": 2837,
-   "Bytes": 55757,
-   "Sha256": "53BC8BC35F65DE9D273EEA3CB708B0C9EFD14C8C55135D97F98595A9CD866BC4"
+   "Bytes": 55755,
+   "Sha256": "41FE28B3D1B1C0A4339F02CF51D9C2D9D49B71F36286AB955EDA5185CC83A346"
   },
   {
    "Name": "kind-02.jsonl.gz",
@@ -34,9 +34,9 @@
   {
    "Name": "kind-05.jsonl.gz",
    "Kind": 5,
-   "Count": 18,
-   "Bytes": 545,
-   "Sha256": "B15E53D325CED0AE16EC79C3094AE47C59194C4E2070DB45B00C68C73BA144AE"
+   "Count": 25,
+   "Bytes": 659,
+   "Sha256": "6C43320BC28A82E86CBDAD8BDB9396B8F63C8A0FA4F518EDD13BC975F4C61C0F"
   },
   {
    "Name": "kind-06.jsonl.gz",
@@ -83,23 +83,23 @@
   {
    "Name": "kind-13.jsonl.gz",
    "Kind": 13,
-   "Count": 25,
-   "Bytes": 640,
-   "Sha256": "1E83F07E8E3D7620B27C601CBAFED7CB92480F043C6F64551DF8C9C3B82C277A"
+   "Count": 34,
+   "Bytes": 766,
+   "Sha256": "67F094CDBB3E59044FDD27CD1301CCF9592F96DFC706DAFAAB81FF88109A5D3D"
   },
   {
    "Name": "kind-14.jsonl.gz",
    "Kind": 14,
    "Count": 10,
-   "Bytes": 337,
-   "Sha256": "C751F54305C04BBD649AFAE667E66E8069F5C41B614B8F95DF132B5E075C207C"
+   "Bytes": 342,
+   "Sha256": "8185EA89F662D774061AE1A92C762E32F703FF0F889B9F9429881EF474D42C21"
   },
   {
    "Name": "kind-15.jsonl.gz",
    "Kind": 15,
    "Count": 10,
    "Bytes": 285,
-   "Sha256": "A3B6DD75C64DE4D084EC5E76B321B50907A4FF1FAB07CC930ADAD2AFD74232D1"
+   "Sha256": "A82280084B59C9863776CC85E49028167C285F92456958D690D9D8B9A29678B9"
   },
   {
    "Name": "kind-16.jsonl.gz",
@@ -112,8 +112,8 @@
    "Name": "kind-17.jsonl.gz",
    "Kind": 17,
    "Count": 15,
-   "Bytes": 458,
-   "Sha256": "878A508D3F71961C2612F0F86BB453350AA39EFE6AC5A7D7D8768C213699EC55"
+   "Bytes": 468,
+   "Sha256": "2C557A01D3BE017FACF8B60DFB1DA71F6E30C07CDF248562ECBE5D7414820E02"
   },
   {
    "Name": "kind-18.jsonl.gz",
@@ -125,9 +125,9 @@
   {
    "Name": "kind-19.jsonl.gz",
    "Kind": 19,
-   "Count": 31,
-   "Bytes": 1076,
-   "Sha256": "A4F4BB5E4F02ABD3D0B6BA48DADE80F229B2FF255B6ECBD5154366F3DA47B70E"
+   "Count": 35,
+   "Bytes": 1193,
+   "Sha256": "7E3AA772CD21A68FCB98FC43A2D0E468BFACD2CA970BD4164B33A7AB912CAABB"
   },
   {
    "Name": "kind-20.jsonl.gz",
@@ -181,9 +181,9 @@
   {
    "Name": "kind-32.jsonl.gz",
    "Kind": 32,
-   "Count": 11,
-   "Bytes": 347,
-   "Sha256": "5495A612465D05B7BE4740596EE1CAD011D5993FD1F0522E436067BA0E6F11E4"
+   "Count": 13,
+   "Bytes": 374,
+   "Sha256": "631D0DA7F681C65F3ED1EF16B997C3EB71FDA7382285014C67971127D6BA48BA"
   },
   {
    "Name": "kind-33.jsonl.gz",
@@ -216,9 +216,9 @@
   {
    "Name": "kind-37.jsonl.gz",
    "Kind": 37,
-   "Count": 16,
-   "Bytes": 527,
-   "Sha256": "B133C4E05A6F0FD63F936250322980803352608BE4797B4B9F13A7110F12D368"
+   "Count": 22,
+   "Bytes": 632,
+   "Sha256": "96500488D8B703D3D05379AB64F4C1B7F2BE16C053A9EB3967C0972F878AC780"
   },
   {
    "Name": "kind-38.jsonl.gz",
